@@ -10,6 +10,7 @@
   --accent-primary: #22d3ee;
   --accent-primary-strong: #06b6d4;
   --accent-secondary: #10b981;
+  --accent-ink: #06283d;
   --accent-soft: rgba(34, 211, 238, 0.12);
   --accent-secondary-soft: rgba(16, 185, 129, 0.14);
   --border-subtle: rgba(148, 163, 184, 0.16);
@@ -37,6 +38,7 @@
   --accent-primary: #0284c7;
   --accent-primary-strong: #0369a1;
   --accent-secondary: #059669;
+  --accent-ink: #ffffff;
   --accent-soft: rgba(2, 132, 199, 0.1);
   --accent-secondary-soft: rgba(5, 150, 105, 0.1);
   --border-subtle: rgba(15, 23, 42, 0.11);
@@ -175,7 +177,7 @@ html[lang="fa"] * {
   font-family: var(--font-mono);
   font-weight: 700;
   font-size: 0.9rem;
-  color: #06283d;
+  color: var(--accent-ink);
   background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
 }
 
@@ -424,7 +426,7 @@ html[dir="rtl"] .btn-primary svg {
 
 .btn-primary {
   background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
-  color: #06283d;
+  color: var(--accent-ink);
   box-shadow: 0 10px 24px -12px rgba(34, 211, 238, 0.55);
 }
 
