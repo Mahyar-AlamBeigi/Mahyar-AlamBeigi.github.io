@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahyar Alambeigi — Data &amp; AI Engineering Portfolio &amp; Resume</title>
+  <meta name="description" content="Resume and engineering portfolio of Mahyar Alambeigi — Computer Engineering undergraduate specializing in Data Engineering, ETL/ELT pipelines, PostgreSQL lakehouses, and Applied Machine Learning." />
+  <meta property="og:title" content="Mahyar Alambeigi — Data &amp; AI Engineering" />
+  <meta property="og:description" content="End-to-end data pipelines, Bronze/Silver/Gold lakehouses, real-time LightGBM/ONNX fraud detection, and FastAPI ML systems." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--primary" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--secondary" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Mahyar Alambeigi Home">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">Mahyar Alambeigi</span>
+          <span class="brand-sub" data-i18n="brandRole">Data &amp; AI Engineering</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation" id="main-nav">
+        <a href="#summary" class="nav-link" data-i18n="navSummary">Summary</a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects">Projects</a>
+        <a href="#experience" class="nav-link" data-i18n="navExperience">Experience</a>
+        <a href="#skills" class="nav-link" data-i18n="navSkills">Skills</a>
+        <a href="#education" class="nav-link" data-i18n="navEducation">Education</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="action-btn action-btn--lang" id="lang-toggle" aria-label="Switch language">
+          <span class="lang-pill" id="lang-label">فا</span>
+        </button>
+
+        <button type="button" class="action-btn action-btn--icon" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="action-btn action-btn--print" id="print-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <path d="M6 9V3h12v6"></path>
+            <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+          </svg>
+          <span data-i18n="printBtn">Print / PDF</span>
+        </button>
+
+        <button type="button" class="action-btn action-btn--icon mobile-menu-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#summary" class="mobile-nav-link" data-i18n="navSummary">Summary</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="navProjects">Projects</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="navExperience">Experience</a>
+        <a href="#skills" class="mobile-nav-link" data-i18n="navSkills">Skills</a>
+        <a href="#education" class="mobile-nav-link" data-i18n="navEducation">Education</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="navContact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Summary -->
+    <section class="hero-section" id="summary">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Seeking Data or AI/ML Engineering Internship</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroName">Mahyar Alambeigi</h1>
+          <p class="hero-role" data-i18n="heroRole">Data &amp; AI Engineering Intern</p>
+
+          <p class="hero-summary" data-i18n="heroSummary">
+            Computer Engineering undergraduate specializing in Data Engineering and Applied Machine Learning, with hands-on experience building end-to-end data and ML systems in Python: REST API ingestion pipelines, PostgreSQL data platforms, a Bronze/Silver/Gold lakehouse, and a real-time fraud-detection platform with streaming features, calibrated LightGBM scoring, and ONNX serving via FastAPI.
+          </p>
+
+          <div class="hero-meta-row">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-i18n="heroLocation">Tehran, Iran</span>
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span data-i18n="heroUniversity">Khatam University (2024 – Present)</span>
+            </span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="ctaProjects">Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <button type="button" class="btn btn-secondary" id="hero-copy-email" data-copy="mahyar.1385.alam@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span data-i18n="ctaCopyEmail">Copy Email</span>
+            </button>
+
+            <div class="social-links" aria-label="Social and Contact Links">
+              <a href="https://github.com/Mahyar-AlamBeigi" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/mahyar-alambeigi-2335a635" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                </svg>
+              </a>
+              <a href="mailto:mahyar.1385.alam@gmail.com" class="social-icon" aria-label="Email" title="mahyar.1385.alam@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+              <a href="tel:+989228503540" class="social-icon" aria-label="Phone" title="+98 922 850 3540">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Pipeline Architecture Preview -->
+        <aside class="pipeline-card" aria-label="System Architecture Preview">
+          <div class="pipeline-card__topbar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="pipeline-card__filename ltr-isolate">system_architecture.yaml</span>
+            <span class="pipeline-card__badge" data-i18n="archLiveLabel">Interactive</span>
+          </div>
+
+          <div class="pipeline-tabs" role="tablist" aria-label="Architecture Pipelines">
+            <button type="button" class="pipeline-tab is-active" role="tab" aria-selected="true" data-pipeline="fraud" data-i18n="archTabFraud">
+              Fraud Detection ML
+            </button>
+            <button type="button" class="pipeline-tab" role="tab" aria-selected="false" data-pipeline="divar" data-i18n="archTabDivar">
+              Divar Auto Pipeline
+            </button>
+          </div>
+
+          <div class="pipeline-stages" id="pipeline-stages">
+            <!-- Rendered by JS, fallback visible below if JS is disabled -->
+          </div>
+
+          <div class="pipeline-detail" id="pipeline-detail">
+            <!-- Rendered by JS -->
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Technical Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="projectsEyebrow">Engineering Work</span>
+            <h2 class="section-title" data-i18n="projectsTitle">Selected Technical Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects" id="project-filters">
+            <button type="button" class="filter-chip is-active" data-filter="all" data-i18n="filterAll">All</button>
+            <button type="button" class="filter-chip" data-filter="ml" data-i18n="filterMl">ML &amp; Serving</button>
+            <button type="button" class="filter-chip" data-filter="data" data-i18n="filterData">Data Engineering</button>
+            <button type="button" class="filter-chip" data-filter="analytics" data-i18n="filterAnalytics">Analytics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Fallback & hydrated cleanly by JS -->
+          <article class="project-card" data-categories="ml,data">
+            <div class="project-card__header">
+              <div>
+                <span class="project-type">End-to-End ML &amp; Streaming</span>
+                <h3 class="project-title">Real-Time Fraud Detection &amp; Feature Platform</h3>
+              </div>
+              <a href="https://github.com/Mahyar-AlamBeigi/realtime-fraud-platform" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <ul class="project-bullets">
+              <li><strong>End-to-End ML Platform:</strong> Built a production-grade fraud-detection system on the exact IEEE-CIS schema (394 transaction + 41 identity columns), with a Bronze/Silver/Gold lakehouse (Parquet + DuckDB) and a synthetic generator matching the real ~3.5% fraud rate.</li>
+              <li><strong>Zero-Leakage Features:</strong> Implemented shared offline/online point-in-time features with sliding-window aggregations (1h/24h/7d) per card, email, and device entity, under strict causal ordering to prevent future and tie-break leakage.</li>
+              <li><strong>Training &amp; Serving:</strong> Temporal train/val/test split with purge gap, isotonic/Platt calibration, and a business-cost optimizer for APPROVE/REVIEW/DECLINE thresholds; verified ONNX export served through a FastAPI scoring API with Redis online feature store, TreeSHAP reason codes, shadow challenger model, and Prometheus PSI/KS drift monitoring.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">LightGBM</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Redpanda/Kafka</span>
+              <span class="tech-tag">DuckDB</span>
+              <span class="tech-tag">Parquet</span>
+              <span class="tech-tag">ONNX</span>
+              <span class="tech-tag">Docker Compose</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-categories="data,analytics">
+            <div class="project-card__header">
+              <div>
+                <span class="project-type">Data Pipeline &amp; Warehouse</span>
+                <h3 class="project-title">Divar Auto Data — Vehicle Listings Data Pipeline</h3>
+              </div>
+              <a href="https://github.com/Mahyar-AlamBeigi/divar-auto-data" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <ul class="project-bullets">
+              <li><strong>API Ingestion at Scale:</strong> Engineered a Python pipeline collecting passenger-car listings across Greater Tehran via Divar API endpoints (search, pagination, detail extraction) across domestic, assembly, and foreign manufacturer categories, with a live-watch mode polling for new and price-updated listings.</li>
+              <li><strong>Reliable Storage:</strong> Partitioned raw CSV storage with token-based upsert and a token index to prevent duplicates; standardized records persisted to PostgreSQL (raw_listings, listings, listing_price_history, pipeline_runs) with first/last-seen tracking and price-history recording.</li>
+              <li><strong>Transformation &amp; Analytics:</strong> Persian/Arabic numeral normalization, price and mileage standardization, and Jalali/Gregorian production-year parsing; regression price predictor, scheduling and health monitoring, analytics reports, a Streamlit dashboard, and Power BI views on PostgreSQL — covered by a Pytest suite.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">PostgreSQL 17</span>
+              <span class="tech-tag">Pytest</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Power BI</span>
+            </div>
+          </article>
+
+          <article class="project-card project-card--wide" data-categories="analytics,ml">
+            <div class="project-card__header">
+              <div>
+                <span class="project-type">Financial Data Workflow</span>
+                <h3 class="project-title">Stock Market &amp; Financial Ratio Screener</h3>
+              </div>
+            </div>
+            <ul class="project-bullets">
+              <li>Built a structured financial data processing workflow to ingest historical equity datasets and compute fundamental valuation ratios, with feature engineering and rule-based performance tiering to systematically classify listed equities for screening.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">scikit-learn</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="expEyebrow">Career History</span>
+            <h2 class="section-title" data-i18n="expTitle">Work Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline" id="experience-list">
+          <article class="timeline-item timeline-item--current">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Data Science Intern</h3>
+                  <p class="timeline-org">Dotin &mdash; Tehran, Iran</p>
+                </div>
+                <span class="period-badge period-badge--active">Dec 2026 &ndash; Present</span>
+              </div>
+              <p class="timeline-desc">
+                Work on data science tasks in Python and SQL: data cleaning and analysis, feature preparation, and machine-learning model development on real-world datasets.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">R&amp;D Assistant</h3>
+                  <p class="timeline-org">Kourosh Investment Management &mdash; Tehran, Iran</p>
+                </div>
+                <span class="period-badge">Summer 2024 (3 Months)</span>
+              </div>
+              <p class="timeline-desc">
+                Compiled, cleaned, and structured financial-market datasets to support daily equity research, valuation modeling, and portfolio performance tracking.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Finance &amp; Accounting Assistant</h3>
+                  <p class="timeline-org">Tejarat Tak &mdash; Tehran, Iran</p>
+                </div>
+                <span class="period-badge">Spring 2024 (3 Months)</span>
+              </div>
+              <p class="timeline-desc">
+                Managed and reconciled structured transaction records across internal accounting spreadsheets, ensuring high data accuracy and standardizing reporting workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="skillsEyebrow">Capabilities</span>
+            <h2 class="section-title" data-i18n="skillsTitle">Technical Skills</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter skill domains" id="skill-filters">
+            <button type="button" class="filter-chip is-active" data-skill-filter="all" data-i18n="skillAll">All Domains</button>
+            <button type="button" class="filter-chip" data-skill-filter="core" data-i18n="skillCore">Programming &amp; CS</button>
+            <button type="button" class="filter-chip" data-skill-filter="de" data-i18n="skillDe">Data Engineering</button>
+            <button type="button" class="filter-chip" data-skill-filter="ml" data-i18n="skillMl">Machine Learning</button>
+            <button type="button" class="filter-chip" data-skill-filter="platform" data-i18n="skillPlatform">Platform &amp; Tools</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Hydrated by JS; fallback cards -->
+          <article class="skill-card" data-skill-domain="core">
+            <div class="skill-card__head">
+              <h3>Programming &amp; Core CS</h3>
+              <span class="skill-count">6</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">SQL (PostgreSQL/SQLite)</span>
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">Data Structures &amp; Algorithms</span>
+              <span class="skill-chip">OOP</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-skill-domain="de">
+            <div class="skill-card__head">
+              <h3>Data Engineering</h3>
+              <span class="skill-count">10</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">ETL/ELT Pipeline Development</span>
+              <span class="skill-chip">REST API Ingestion</span>
+              <span class="skill-chip">Data Modeling</span>
+              <span class="skill-chip">Partitioned Storage</span>
+              <span class="skill-chip">Point-in-Time Feature Engineering</span>
+              <span class="skill-chip">Data Quality &amp; Normalization</span>
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">NumPy</span>
+              <span class="skill-chip">DuckDB</span>
+              <span class="skill-chip">Parquet</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-skill-domain="ml">
+            <div class="skill-card__head">
+              <h3>Machine Learning</h3>
+              <span class="skill-count">7</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">LightGBM</span>
+              <span class="skill-chip">scikit-learn</span>
+              <span class="skill-chip">Regression &amp; Classification</span>
+              <span class="skill-chip">Model Calibration (Isotonic/Platt)</span>
+              <span class="skill-chip">Feature Engineering</span>
+              <span class="skill-chip">SHAP Explainability</span>
+              <span class="skill-chip">EDA</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-skill-domain="platform">
+            <div class="skill-card__head">
+              <h3>Platform &amp; Tools</h3>
+              <span class="skill-count">13</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip">Redis</span>
+              <span class="skill-chip">Redpanda/Kafka</span>
+              <span class="skill-chip">Docker &amp; Docker Compose</span>
+              <span class="skill-chip">ONNX Runtime</span>
+              <span class="skill-chip">Prometheus</span>
+              <span class="skill-chip">Streamlit</span>
+              <span class="skill-chip">Power BI</span>
+              <span class="skill-chip">Pytest</span>
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">Linux/Ubuntu</span>
+              <span class="skill-chip">Jupyter</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="eduEyebrow">Academic Background</span>
+            <h2 class="section-title" data-i18n="eduTitle">Education &amp; Languages</h2>
+          </div>
+        </div>
+
+        <div class="edu-lang-grid">
+          <article class="info-card">
+            <div class="info-card__badge" data-i18n="eduCardLabel">Education</div>
+            <h3 class="info-card__title" data-i18n="eduDegree">B.Sc. in Computer Engineering</h3>
+            <p class="info-card__sub" data-i18n="eduSchool">Khatam University, Tehran, Iran</p>
+            <div class="info-card__meta">
+              <span class="period-badge period-badge--active" data-i18n="eduPeriod">2024 &ndash; Present</span>
+              <span class="focus-pill" data-i18n="eduFocus">Data Engineering &amp; Applied ML</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__badge" data-i18n="langCardLabel">Languages</div>
+            <div class="lang-bars">
+              <div class="lang-row">
+                <div class="lang-row__head">
+                  <span class="lang-name" data-i18n="langPersianName">Persian</span>
+                  <span class="lang-level" data-i18n="langPersianLevel">Native Proficiency</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill" style="width: 100%"></div>
+                </div>
+              </div>
+              <div class="lang-row">
+                <div class="lang-row__head">
+                  <span class="lang-name" data-i18n="langEnglishName">English</span>
+                  <span class="lang-level" data-i18n="langEnglishLevel">Professional Working Proficiency (B2)</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill progress-fill--secondary" style="width: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-panel__intro">
+            <span class="section-eyebrow" data-i18n="contactEyebrow">Get In Touch</span>
+            <h2 class="section-title" data-i18n="contactTitle">Let&rsquo;s Connect</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              Open to Data Engineering and AI/ML Engineering internship opportunities. Reach out directly via email, phone, or connect on GitHub and LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <span class="contact-card__label" data-i18n="contactEmailLabel">Email</span>
+              <a href="mailto:mahyar.1385.alam@gmail.com" class="contact-card__value ltr-isolate">mahyar.1385.alam@gmail.com</a>
+              <button type="button" class="copy-mini-btn" data-copy="mahyar.1385.alam@gmail.com" data-i18n="copyBtn">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card__label" data-i18n="contactPhoneLabel">Phone</span>
+              <a href="tel:+989228503540" class="contact-card__value ltr-isolate">+98 922 850 3540</a>
+              <button type="button" class="copy-mini-btn" data-copy="+98 922 850 3540" data-i18n="copyBtn">Copy</button>
+            </div>
+
+            <a href="https://github.com/Mahyar-AlamBeigi" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--link">
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value ltr-isolate">github.com/Mahyar-AlamBeigi</span>
+              <span class="contact-card__arrow" aria-hidden="true">&#8599;</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/mahyar-alambeigi-2335a635" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--link">
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value ltr-isolate">in/mahyar-alambeigi-2335a635</span>
+              <span class="contact-card__arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note" data-i18n="footerNote">Mahyar Alambeigi &bull; Tehran, Iran &bull; Built as a bilingual Data &amp; AI Engineering resume.</p>
+      <div class="footer-actions">
+        <a href="#top" class="footer-link" data-i18n="backToTop">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
